@@ -82,3 +82,63 @@
 footer{display:flex;justify-content:space-between;color:#a0a49b;font-size:8px;padding:30px 0 25px;margin-top:12px}
 @media(max-width:760px){.shell{padding:0 16px}.intro{padding:40px 0 28px}.game{grid-template-columns:1fr}.boardPanel,.trayPanel{padding:16px}.board{gap:3px}.square{border-radius:5px}.cellType{font-size:5px}.trayPanel{order:2}}
 @media(max-width:380px){.piece{padding:7px;gap:4px}.miniShape{transform:scale(.88)}.pieceLabel{font-size:6px}}
+/* PHONE LANDSCAPE LAYOUT */
+@media screen and (orientation: landscape) and (max-height: 500px) {
+
+  .game {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(0, 0.6fr);
+    gap: 12px;
+    align-items: start;
+  }
+
+  .boardPanel,
+  .trayPanel {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .board {
+    width: 100%;
+    max-width:  min(100%, 65vh);
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .trayPanel {
+    max-height: 85vh;
+    overflow-y: auto;
+  }
+
+  .pieces {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 4px;
+  }
+
+  .piece {
+    min-width: 0;
+    min-height: 65px;
+    padding: 1px 2px;
+    transform: scale(0.9);
+  }
+
+  .miniShape {
+    transform: scale(0.75);
+    transform-origin: center;
+  }
+  .game {
+    align-items: stretch;
+  }
+  
+  .boardPanel,
+  .trayPanel {
+    height: 100%;
+    min-height: 0;
+  }
+  
+  .trayPanel {
+    max-height: none;
+    overflow-y: auto;
+  }
+}

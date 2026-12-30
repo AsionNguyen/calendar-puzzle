@@ -433,7 +433,7 @@ function flipVerticalSelected() {
                   return <i key={i} className={shape.some(c=>c.x===x&&c.y===y)?"on":""}/>;
                 })}
               </span>
-              <span className="pieceLabel">{isPlaced?"PLACED":selected===piece.id?"SELECTED":""}</span>
+              <span className="pieceLabel">{isPlaced?"":selected===piece.id?"SELECTED":""}</span>
             </button>;
           })}
         </div>
